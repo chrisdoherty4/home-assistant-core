@@ -382,6 +382,7 @@ FLOWS = {
         "lyric",
         "madvr",
         "mailgun",
+        "maint",
         "mastodon",
         "matter",
         "mcp",

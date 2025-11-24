@@ -1,0 +1,11 @@
+{
+  "domain": "maint",
+  "name": "Maint",
+  "codeowners": ["@chrisdoherty4"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://www.home-assistant.io/integrations/maint",
+  "integration_type": "system",
+  "iot_class": "calculated",
+  "quality_scale": "bronze"
+}
